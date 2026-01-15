@@ -1,1 +1,1 @@
-Welcome to the EIP_work wiki!
+Welcome to the UNLV_EIP wiki!
